@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yan Mobile Product Design"
+  short_description: "Apply a reusable 375 px mobile component system"
+  default_prompt: "Use $yan-mobile-product-design-skill to design a polished mobile product screen with this component system."
