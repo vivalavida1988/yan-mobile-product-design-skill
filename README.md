@@ -15,7 +15,7 @@ The Skill covers:
 ## Install
 
 ```bash
-npx skills add https://github.com/<github-username>/yan-mobile-product-design-skill --skill yan-mobile-product-design-skill
+npx skills add https://github.com/vivalavida1988/yan-mobile-product-design-skill --skill yan-mobile-product-design-skill
 ```
 
 The installable Skill is located at [`skills/yan-mobile-product-design-skill`](skills/yan-mobile-product-design-skill).
